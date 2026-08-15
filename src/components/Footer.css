@@ -1,0 +1,116 @@
+.footer-wrapper {
+  margin-top: 4rem;
+  padding-bottom: 2rem;
+}
+
+.footer-banner {
+  background-color: var(--color-accent);
+  border-radius: var(--radius-xl);
+  color: var(--color-surface);
+  padding: 4rem 2rem 2rem 2rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(255, 75, 75, 0.25);
+}
+
+.banner-content {
+  text-align: center;
+  position: relative;
+  padding-bottom: 5rem;
+}
+
+.footer-title {
+  font-size: 3.5rem;
+  color: var(--color-surface);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+@media (min-width: 768px) {
+  .footer-title {
+    font-size: 4.5rem;
+  }
+}
+
+.floating-tags {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.bottom-tags {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.tag-item {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: var(--radius-full);
+  color: var(--color-text);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tag-yellow { background-color: #FFE600; }
+.tag-blue { background-color: #90D5FF; }
+.tag-green { background-color: #B5F482; }
+.tag-orange { background-color: #FFB347; }
+.tag-yellow2 { background-color: #FFDE59; }
+
+.footer-bottom-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 900px) {
+  .footer-bottom-bar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.footer-copy {
+  opacity: 0.9;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  opacity: 0.9;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-surface);
+  transition: background 0.2s ease;
+}
+
+.footer-socials a:hover {
+  background: var(--color-surface);
+  color: var(--color-accent);
+}

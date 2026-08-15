@@ -1,0 +1,128 @@
+.product-cards-container {
+  display: flex;
+  gap: var(--spacing-6);
+  overflow-x: auto;
+  padding: var(--spacing-4) 0 var(--spacing-8) 0;
+  margin-top: calc(var(--spacing-8) * -1); /* Overlap hero */
+  position: relative;
+  z-index: 5;
+}
+
+.product-cards-container::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .product-cards-container {
+    margin-top: calc(var(--spacing-16) * -1);
+    padding-bottom: var(--spacing-12);
+  }
+}
+
+.juiceland-card {
+  flex: 0 0 240px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-3);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.juiceland-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-image-bg {
+  position: relative;
+  background-color: #F8F9FA;
+  border-radius: var(--radius-md);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.juiceland-card:hover .card-img {
+  transform: scale(1.1);
+}
+
+.card-rating {
+  position: absolute;
+  top: var(--spacing-2);
+  right: var(--spacing-2);
+  background-color: var(--color-surface);
+  padding: 4px 8px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  padding: 0 var(--spacing-1);
+}
+
+.card-title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.card-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-2);
+}
+
+.current-price {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--color-text);
+}
+
+.old-price {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  text-decoration: line-through;
+}
+
+.add-btn {
+  background-color: var(--color-accent);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.add-btn:hover {
+  transform: scale(1.1);
+  background-color: #E03535;
+}
